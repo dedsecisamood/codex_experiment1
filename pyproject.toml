@@ -1,0 +1,11 @@
+[project]
+name = "delta-wing-gci-telemetry"
+version = "0.1.0"
+description = "Python telemetry backend for the Delta Wing Ground Control Interface."
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.unittest]
+start-dir = "tests/backend"
+pattern = "test_*.py"
+

@@ -1,0 +1,20 @@
+{
+  "name": "delta-wing-gci",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Custom Ground Control Interface for a high-speed delta-wing UAV.",
+  "workspaces": [
+    "apps/desktop"
+  ],
+  "scripts": {
+    "dev": "npm --workspace @gci/desktop run dev",
+    "dev:web": "concurrently -k \"python services/telemetry/server.py --endpoint sim --port 8765\" \"npm --workspace @gci/desktop run dev:renderer\"",
+    "preview:web": "concurrently -k \"python services/telemetry/server.py --endpoint sim --port 8765\" \"python -m http.server 5173 --bind 127.0.0.1 --directory apps/desktop/dist/renderer\"",
+    "build": "npm --workspace @gci/desktop run build",
+    "lint": "npm --workspace @gci/desktop run lint",
+    "test:backend": "python -m unittest discover -s tests/backend -p \"test_*.py\""
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

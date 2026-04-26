@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://delta-wing-gci.local/schemas/settings.schema.json",
+  "title": "Delta Wing GCI Settings",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "telemetryEndpoint": { "type": "string", "default": "sim" },
+    "telemetryPort": { "type": "integer", "default": 8765 },
+    "baud": { "type": "integer", "default": 57600 },
+    "offlineTileTemplate": { "type": "string", "default": "/offline-tiles/{z}/{x}/{y}.png" },
+    "batteryLowPct": { "type": "number", "default": 22 },
+    "batteryCriticalPct": { "type": "number", "default": 15 },
+    "maxRangeM": { "type": "number", "default": 10000 },
+    "minPayloadAltM": { "type": "number", "default": 40 }
+  }
+}
+
